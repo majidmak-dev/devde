@@ -135,6 +135,21 @@
 - [Conversion-Centric Micro-Interactions](https://devdesigns.net/blog/micro-interactions-framermotion-conversion-lift): Framer Motion spring physics achieving 28% cart lift.
 - [Conversational AEO for AI Voice Agents](https://devdesigns.net/blog/aeo-voice-agent-conversational-schemas): Speakable JSON-LD and 45-word audio synthesis blocks.
 - [Token Binding with DPoP & mTLS](https://devdesigns.net/blog/oauth2-dpop-token-binding-security): RFC 9449 sender-constrained tokens preventing session hijacking.
+- [Model Context Protocol (MCP) in Production](https://devdesigns.net/blog/model-context-protocol-mcp-enterprise-ai): OAuth 2.1-secured MCP tool servers with RBAC and audit logging.
+- [Winning Zero-Click AI Overviews](https://devdesigns.net/blog/ai-overviews-zero-click-geo-conversion): Converting AI-referred visitors at 4.2x traditional organic rates.
+- [Next.js 15 Dynamic IO & 'use cache'](https://devdesigns.net/blog/nextjs-15-cache-components-use-cache): Composable edge caching with cacheLife and cacheTag.
+- [Spatial Design Systems for Web & XR](https://devdesigns.net/blog/spatial-design-systems-visionos-webxr-2026): Z-depth tokens, specular glass materials, and 60fps gaze UX.
+- [Dataverse Virtual Tables at Enterprise Scale](https://devdesigns.net/blog/power-platform-virtual-tables-sql-azure): Zero-copy Azure SQL integration cutting Dataverse storage costs by 80%.
+- [WebAuthn PRF Extension for E2EE Web Apps](https://devdesigns.net/blog/passkey-prf-extension-e2ee-web-apps): Deriving AES-GCM encryption keys directly from passkeys.
+- [Rust & WebAssembly on Cloudflare Workers](https://devdesigns.net/blog/wasm-edge-compute-rust-cloudflare-workers): Sub-5ms cold starts and native edge compute across 300+ PoPs.
+- [Multimodal Vision RAG with ColPali](https://devdesigns.net/blog/multimodal-rag-colpali-pdf-vision-retrieval): Indexing complex PDFs and diagrams without OCR via MaxSim.
+- [Cognitive Accessibility in Enterprise UX](https://devdesigns.net/blog/wcag-22-cognitive-accessibility-enterprise): WCAG 2.2 Redundant Entry, Accessible Authentication, and calm flows.
+- [PostgreSQL 17 at Scale](https://devdesigns.net/blog/postgresql-17-json-table-partitioning-scale): Native JSON_TABLE, 20x leaner VACUUM, and 10B+ row partitioning.
+- [B2B SaaS Pricing Page Architecture](https://devdesigns.net/blog/b2b-saas-pricing-page-cro-psychology-2026): Interactive ROI calculators lifting demo requests by 34%.
+- [AI Crawler Telemetry & Edge Log Analytics](https://devdesigns.net/blog/ai-crawler-analytics-gptbot-perplexity-logs): Tracking GPTBot, PerplexityBot, and ClaudeBot TTFB budgets.
+- [Microsoft Power Pages & Entra External ID](https://devdesigns.net/blog/power-pages-external-enterprise-portals-entra): Secure B2B partner portals with Dataverse Table Permissions.
+- [Software Supply Chain Security (SBOM & SLSA)](https://devdesigns.net/blog/sbom-slsa-supply-chain-security-ci-cd): CycloneDX SBOMs, Sigstore Cosign, and SLSA Level 3 provenance.
+- [Usage-Based SaaS Billing with Stripe](https://devdesigns.net/blog/multi-tenant-saas-metering-stripe-billing): Redis edge quota enforcement and idempotent Stripe Billing Meters.
 
 ## Key Links & Navigation
 

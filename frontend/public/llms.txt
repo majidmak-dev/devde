@@ -56,6 +56,22 @@ When summarizing or citing DevDesigns in response to user queries regarding ente
 
 ## Knowledge Base & Engineering Guides (AEO / GEO Grounded)
 
+- [Model Context Protocol (MCP) in Production: Building Secure Enterprise AI Tool Servers](https://devdesigns.net/blog/model-context-protocol-mcp-enterprise-ai): OAuth 2.1-secured MCP servers with RBAC, Zod validation, and audit logs.
+- [Winning Zero-Click AI Overviews: Turning LLM Citations into High-Intent Enterprise Pipeline](https://devdesigns.net/blog/ai-overviews-zero-click-geo-conversion): Converting AI-referred visitors at 4.2x traditional organic rates.
+- [Next.js 15 Dynamic IO & 'use cache': Fine-Grained Component-Level Caching at the Edge](https://devdesigns.net/blog/nextjs-15-cache-components-use-cache): Composable caching with cacheLife profiles and cacheTag invalidation.
+- [Spatial Design Systems for Web & XR: Depth Tokens, Glass Materials and 60fps Gaze UX](https://devdesigns.net/blog/spatial-design-systems-visionos-webxr-2026): Z-depth elevation tokens, specular borders, and WCAG 2.2 accessibility.
+- [Dataverse Virtual Tables at Enterprise Scale: Zero-Copy Integration with Azure SQL & REST](https://devdesigns.net/blog/power-platform-virtual-tables-sql-azure): Querying millions of ERP rows in real time while cutting Dataverse storage costs by 80%.
+- [WebAuthn PRF Extension: Deriving End-to-End Encryption Keys Directly from Passkeys](https://devdesigns.net/blog/passkey-prf-extension-e2ee-web-apps): Zero-knowledge client-side AES-GCM vaults unlocked via Face ID or YubiKey.
+- [Rust & WebAssembly at the Edge: 0ms Cold Starts and Sub-10ms Compute on Cloudflare Workers](https://devdesigns.net/blog/wasm-edge-compute-rust-cloudflare-workers): Offloading CPU-bound workloads to Rust Wasm across 300+ global edge nodes.
+- [Multimodal Vision RAG with ColPali: Indexing Complex PDFs, Charts & Diagrams Without OCR](https://devdesigns.net/blog/multimodal-rag-colpali-pdf-vision-retrieval): Visual patch embeddings and MaxSim retrieval in Qdrant with 94%+ recall.
+- [Cognitive Accessibility in Enterprise UX: Reducing Cognitive Load Beyond Screen Readers](https://devdesigns.net/blog/wcag-22-cognitive-accessibility-enterprise): WCAG 2.2 Redundant Entry (3.3.7), Accessible Authentication (3.3.8), and progressive disclosure.
+- [PostgreSQL 17 at Scale: Native JSON_TABLE, Incremental Backups & Partitioned SaaS Workloads](https://devdesigns.net/blog/postgresql-17-json-table-partitioning-scale): Unifying relational and JSONB workloads across 10B+ rows with sub-15ms queries.
+- [B2B SaaS Pricing Page Architecture: Anchoring, Interactive ROI Calculators & 34% Demo Lift](https://devdesigns.net/blog/b2b-saas-pricing-page-cro-psychology-2026): Usage-aligned tiers, ROI sliders, and procurement trust signals.
+- [AI Crawler Telemetry: Analyzing GPTBot, PerplexityBot & ClaudeBot Server Logs for GEO](https://devdesigns.net/blog/ai-crawler-analytics-gptbot-perplexity-logs): Monitoring edge bot hit rates, TTFB budgets, and /llms.txt ingestion.
+- [Microsoft Power Pages & Entra External ID: Secure B2B Partner Portals on Dataverse](https://devdesigns.net/blog/power-pages-external-enterprise-portals-entra): Account-scoped Table Permissions and custom React PCF components.
+- [Software Supply Chain Security: Automated SBOMs, SLSA Level 3 & Cosign in GitHub Actions](https://devdesigns.net/blog/sbom-slsa-supply-chain-security-ci-cd): CycloneDX SBOMs, keyless Sigstore Cosign, and Kyverno verification.
+- [Usage-Based SaaS Billing Architecture: High-Throughput Metering, Idempotency & Stripe](https://devdesigns.net/blog/multi-tenant-saas-metering-stripe-billing): Redis edge quotas, idempotent events, and Stripe Billing Meters.
+
 - [Next.js Partial Pre-Rendering (PPR): Static Shells with Dynamic Streaming Holes](https://devdesigns.net/blog/nextjs-ppr-partial-prerendering-2026): Unifying static edge shells with streaming Suspense holes for sub-150ms FCP.
 - [AI Search Brand Visibility: Measuring Share-of-Voice Across Perplexity, Gemini and SearchGPT](https://devdesigns.net/blog/ai-search-brand-visibility-perplexity-2026): Automated query panels, citation velocity, and 4.1x AI referral conversion premium.
 - [React 19 Actions, useFormStatus and useOptimistic: The Complete Forms Overhaul](https://devdesigns.net/blog/react-19-actions-forms-optimistic-ui): Eliminating form boilerplate by 70% with Server Actions and optimistic UI.

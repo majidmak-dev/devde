@@ -5,24 +5,24 @@ import { Scale, Zap, ShieldCheck, Globe, Cpu } from "lucide-react";
 
 const termsSections = [
     {
-        title: "1. Acceptance of Sovereignty and Professional Partnership",
-        content: `By actively accessing, browsing, or utilizing the DevDesigns digital platform and its associated services, you enter into a binding professional partnership. You agree to utilize our elite digital infrastructure, technical capabilities, and design services in absolute compliance with all international regulations, internet standards, and our core standards of engineering excellence. Failure to abide by these fundamental principles gives DevDesigns the right to restrict or terminate access to maintain ecosystem integrity. This legally binding agreement sets the framework for a high-performance collaboration between your enterprise and our infrastructure experts.`
+        title: "1. Using DevDesigns",
+        content: `By browsing devdesigns.net or engaging our team for design, engineering, or consulting work, you agree to these Terms of Service. Please use our website, guides, and contact tools lawfully and respectfully. We reserve the right to restrict access if someone attempts to abuse forms, scrape private endpoints, or disrupt site availability.`
     },
     {
-        title: "2. Service Provision, Maintenance, and Edge Network Reliability",
-        content: `DevDesigns is fiercely committed to providing world-class UI/UX, software development, and edge hosting infrastructure. We rigorously maintain a 99.999% uptime target through redundant server deployments and cross-region load balancing. Scheduled maintenance is performed using cutting-edge OpenAI-driven predictive models to ensure minimal impact on live deployments. You acknowledge that world-class infrastructure requires periodic, sophisticated optimization cycles for peak performance. During these critical optimization windows, we prioritize keeping your primary application services uninterrupted.`
+        title: "2. Services, Scope & Availability",
+        content: `We aim to keep devdesigns.net and all client-hosted applications fast, reliable, and available around the clock. When we perform scheduled maintenance or infrastructure upgrades, we work to minimize disruption. Specific project deliverables, timelines, uptime commitments, and support terms for client engagements are defined in each signed Statement of Work (SOW).`
     },
     {
-        title: "3. Intellectual Property Rights and Usage Licenses",
-        content: `We fundamentally respect that your creative visions, customer data, and brand identity, once deployed, are purely your proprietary assets. However, all underlying framework logic, proprietary artificial intelligence models, automation scripts, and foundational design systems developed originally by DevDesigns remain the exclusive and protected intellectual property of DevDesigns. We grant you a perpetual, non-exclusive, multi-region license to utilize these underlying systems purely within the scope of your active assets and hosted deployments. You agree not to reverse-engineer, resell, or distribute our proprietary source infrastructure without explicit authorization.`
+        title: "3. Intellectual Property & Ownership",
+        content: `When a client project is paid for and delivered under an agreement, the custom website, application code, and brand assets built for that client belong to the client as outlined in their contract. General articles, code snippets, and technical guides published on our blog are owned by DevDesigns and may be referenced with attribution, but may not be republished in bulk without permission.`
     },
     {
-        title: "4. User Responsibilities, Security Obligations, and Platform Conduct",
-        content: `As an engaged partner in this digital ecosystem, you bear the primary responsibility for maintaining the strict security and confidentiality of your administrative account credentials and API keys. Any unauthorized attempts to breach our "Fortress" security architecture, intercept internal network traffic, or misuse our AI infrastructure for scraping or brute-force attacks will result in immediate and permanent termination of services. We vigorously protect our global network integrity to ensure all our clients experience an uncompromisingly secure environment, and we enforce a zero-tolerance policy for malicious technical conduct.`
+        title: "4. Account Security & Acceptable Use",
+        content: `If you are given access to a client portal or administrative dashboard, you are responsible for keeping your login credentials and API keys secure. Automated attacks, unauthorized vulnerability scanning, spam submissions, or attempts to bypass rate limits are strictly prohibited and may result in immediate account suspension.`
     },
     {
-        title: "5. Comprehensive Limitation of Liability and Reliability Matrix",
-        content: `While DevDesigns provides ultra-premium infrastructure built on battle-tested technologies, we are not legally or financially liable for catastrophic external network internet failures, downstream data breaches caused directly by user negligence and compromised passwords, or indirect market fluctuations impacting your business revenue. In the event of system errors or service interruptions, our total collective liability is strictly and contractually limited to the actual service fees paid by your entity to DevDesigns in the trailing 12-month period. We recommend maintaining your own comprehensive disaster recovery plans for total business continuity.`
+        title: "5. Disclaimers & Limitation of Liability",
+        content: `Our blog articles, architecture guides, and benchmarks are published for educational and informational purposes. While we test our code and verify our metrics carefully, software environments vary and we cannot guarantee specific third-party search rankings or commercial outcomes. To the extent permitted by law, DevDesigns' liability for any claim related to website use or services is limited to the fees paid for the relevant service.`
     }
 ];
 
@@ -44,7 +44,7 @@ export default function TermsPage() {
                         animate={{ opacity: 1, x: 0 }}
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-black uppercase tracking-[0.2em]"
                     >
-                        <Scale className="w-4 h-4" /> Professional Service Agreement
+                        <Scale className="w-4 h-4" /> Terms & Conditions
                     </motion.div>
                     <motion.h1
                         initial={{ opacity: 0, y: 20 }}
@@ -60,8 +60,11 @@ export default function TermsPage() {
                         transition={{ delay: 0.2 }}
                         className="text-xl text-muted-foreground italic font-medium max-w-2xl leading-relaxed"
                     >
-                        Our terms are designed to foster world-class collaboration and protect the integrity of our shared digital infrastructure.
+                        Clear, plain-English terms governing how you use devdesigns.net, read our technical publications, and work with our team.
                     </motion.p>
+                    <div className="text-sm text-white/40 font-bold">
+                        Last Updated: December 29, 2026
+                    </div>
                 </section>
 
                 {/* Terms Sections */}
@@ -72,7 +75,7 @@ export default function TermsPage() {
                             initial={{ opacity: 0, x: idx % 2 === 0 ? -20 : 20 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: idx * 0.1 }}
+                            transition={{ delay: idx * 0.08 }}
                             className="glass p-12 rounded-[4rem] border border-white/5 bg-white/[0.01] hover:border-primary/20 transition-all duration-500 group"
                         >
                             <div className="flex items-start gap-8">
@@ -106,18 +109,18 @@ export default function TermsPage() {
                             </div>
                             <div className="flex flex-col items-center gap-2">
                                 <Cpu className="w-8 h-8 text-white/20" />
-                                <span className="text-[10px] uppercase font-black tracking-widest opacity-40">Infrastructure</span>
+                                <span className="text-[10px] uppercase font-black tracking-widest opacity-40">Engineering</span>
                             </div>
                             <div className="flex flex-col items-center gap-2">
                                 <Zap className="w-8 h-8 text-amber-500/40" />
-                                <span className="text-[10px] uppercase font-black tracking-widest opacity-40">Performance</span>
+                                <span className="text-[10px] uppercase font-black tracking-widest opacity-40">Reliability</span>
                             </div>
                         </div>
                         <h2 className="text-4xl md:text-6xl font-black italic tracking-tighter leading-none">
-                            Engineering <span className="text-primary italic">Excellence</span> Shared
+                            Questions About <span className="text-primary italic">These Terms?</span>
                         </h2>
                         <p className="text-xl text-muted-foreground italic font-medium max-w-2xl mx-auto leading-relaxed">
-                            By continuing to use our platform, you acknowledge and agree to these terms. Together, we build the future of the web.
+                            Reach out anytime at <span className="text-white font-bold">hello@devdesigns.net</span> if you need clarification on project agreements or site usage.
                         </p>
                     </div>
                 </motion.section>

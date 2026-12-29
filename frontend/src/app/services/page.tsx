@@ -24,10 +24,10 @@ export default function ServicesPage() {
                         <span>Our Expertise</span>
                     </div>
                     <h1 className="text-5xl md:text-8xl font-black italic tracking-tighter">
-                        Enterprise <span className="text-primary italic">Digital Solutions</span>
+                        Practical <span className="text-primary italic">Digital Engineering</span>
                     </h1>
                     <p className="text-xl text-muted-foreground max-w-2xl mx-auto italic">
-                        From world-class design to ultra-secure infrastructure, we provide the tools you need to build a dominant digital presence.
+                        From clean product design to fast, reliable cloud infrastructure, we build software your team and customers actually enjoy using.
                     </p>
                 </motion.div>
 
@@ -51,9 +51,9 @@ export default function ServicesPage() {
             {/* Bottom CTA */}
             <section className="container mx-auto px-4 py-20 text-center">
                 <div className="glass p-12 rounded-[3.5rem] space-y-6 bg-gradient-to-br from-primary/5 to-transparent border border-white/5">
-                    <h2 className="text-4xl md:text-6xl font-black italic tracking-tighter">Ready to <span className="text-primary italic">Scale?</span></h2>
+                    <h2 className="text-4xl md:text-6xl font-black italic tracking-tighter">Ready to <span className="text-primary italic">Start?</span></h2>
                     <p className="text-muted-foreground max-w-xl mx-auto italic text-lg">
-                        Talk to our experts today and discover how DevDesigns can transform your business with cutting-edge technology.
+                        Tell us what you are planning and we will walk through scope, architecture, and realistic timelines together.
                     </p>
                     <Button
                         size="lg"

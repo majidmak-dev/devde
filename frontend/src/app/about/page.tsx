@@ -133,13 +133,13 @@ export default function AboutPage() {
                     >
                         <div className="inline-flex items-center space-x-2 glass px-4 py-1.5 rounded-full border border-primary/20 text-primary font-bold tracking-widest uppercase text-xs mb-2">
                             <Award className="w-4 h-4" />
-                            <span>Enterprise Digital Engineering Agency</span>
+                            <span>Independent Design & Engineering Studio</span>
                         </div>
                         <h1 className="text-3xl sm:text-5xl md:text-8xl font-black tracking-tighter italic">
-                            Building the <span className="text-primary italic">Digital Future</span>
+                            Software Built <span className="text-primary italic">With Craft</span>
                         </h1>
                         <p className="text-xl md:text-2xl text-muted-foreground italic max-w-2xl mx-auto opacity-80 leading-relaxed">
-                            DevDesigns is an enterprise-grade agency specializing in high-performance infrastructure, conversion-focused UI/UX, and AI-driven business solutions.
+                            DevDesigns is a product engineering and UI/UX studio focused on fast web applications, practical cloud architecture, and honest technical SEO.
                         </p>
                         <div className="flex flex-wrap justify-center gap-4 pt-8">
                             <Button
@@ -351,10 +351,10 @@ export default function AboutPage() {
                     >
                         <div className="orb -top-20 -right-20 bg-primary/20 w-[400px] h-[400px]" />
                         <h2 className="text-4xl md:text-7xl font-black tracking-tighter italic mb-8 relative z-10">
-                            Ready to build your <br /><span className="text-primary italic">Legacy?</span>
+                            Let&apos;s Build Something <br /><span className="text-primary italic">Useful Together</span>
                         </h2>
                         <p className="text-xl text-muted-foreground italic mb-12 max-w-2xl mx-auto opacity-80 relative z-10">
-                            Don&apos;t just launch a website. Build a digital empire that scales with your ambition.
+                            Share what you are working on and we will help you scope a clean, maintainable path to launch.
                         </p>
                         <Button
                             className="bg-primary hover:bg-primary/90 text-white font-black rounded-2xl h-16 px-12 text-xl btn-glow shadow-primary/20 relative z-10"

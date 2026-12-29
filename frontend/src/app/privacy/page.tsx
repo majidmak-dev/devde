@@ -1,43 +1,50 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Shield, Lock, Globe, Bell, UserCheck } from "lucide-react";
+import { Shield, Lock, Globe, Bell, UserCheck, Cookie, Mail } from "lucide-react";
 
 const privacySections = [
     {
-        id: "data-collection",
-        title: "Data Collection & Sovereignty",
+        id: "information-we-collect",
+        title: "1. Information We Collect",
         icon: Globe,
-        summary: "We only collect what's vital for your enterprise performance.",
-        content: `At DevDesigns, we prioritize your digital sovereignty and the privacy of your users. We collect minimal information required to provide our elite infrastructure services. This includes account details, technical logs for performance optimization, communication preferences, and analytics telemetry data which helps us identify potential performance bottlenecks. We explicitly do not engage in unauthorized tracking, shadow profiling, or data harvesting logic. Our commitment to you is transparency and limitation of purpose. Your data remains your absolute asset and we only process it in alignment with strict, GDPR-compliant protocols that put you firmly in control of your digital footprint.`
+        summary: "Basic contact details and standard server logs needed to run the site.",
+        content: `When you visit devdesigns.net or submit a project inquiry, we collect only the information you choose to share—such as your name, email address, company name, and project details. Like most websites, our servers also record standard technical logs (browser type, referring page, approximate region, and timestamps) to keep the site fast, diagnose errors, and prevent spam or abuse.`
     },
     {
-        id: "security-protocols",
-        title: "Fortress Security Standards",
-        icon: Shield,
-        summary: "Military-grade encryption for all assets at rest and in transit.",
-        content: `Our &quot;Fortress&quot; security architecture ensures that your data is heavily protected by AES-256 encryption at all times, both at rest in our distributed databases and in transit across the global network. We implement Zero Trust network protocols natively, meaning every single access request is verified individually regardless of its origin. Furthermore, our AI-driven monitoring systems proactively identify and neutralize potential threats across our ecosystem. Multi-factor authentication, regular penetration testing by independent security auditors, and isolated tenant environments guarantee that your private information never falls into the wrong environments.`
+        id: "cookies-adsense",
+        title: "2. Cookies, Analytics & Google AdSense",
+        icon: Cookie,
+        summary: "How we use Google Analytics and Google AdSense advertising cookies.",
+        content: `We use cookies and similar technologies to understand how visitors read our articles and to display relevant advertisements through Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on a visitor's prior visits to devdesigns.net or other websites on the Internet. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to our site and/or other sites. You may opt out of personalized advertising at any time by visiting Google Ads Settings (https://adssettings.google.com) or by visiting www.aboutads.info/choices. You can also disable cookies through your browser settings.`
     },
     {
-        id: "ai-processing",
-        title: "AI & Machine Learning Usage",
-        icon: Lock,
-        summary: "OpenAI models used for optimization, never for re-training.",
-        content: `We actively utilize advanced OpenAI models and proprietary machine learning algorithms to provide sophisticated predictive maintenance, intelligent traffic routing, and proactive security auditing. Importantly, your proprietary data, application logs, or source code are never used to re-train any public or shared AI models. All artificial intelligence processing is performed strictly within our secure, isolated sandboxed environments. This ensures we can deliver next-generation AI-powered performance optimizations while maintaining total and uncompromised confidentiality for your complex business strategies and intellectual property.`
-    },
-    {
-        id: "third-party",
-        title: "Third-Party Integrity",
+        id: "how-we-use-data",
+        title: "3. How We Use Your Information",
         icon: UserCheck,
-        summary: "Zero-selling policy. Third parties only for essential infra.",
-        content: `DevDesigns follows an uncompromising zero-selling policy. We absolutely never sell, rent, or lease your data, personal information, or user analytics to advertisers, data brokers, or third-party marketing agencies. We only share required technical information with essential and vetted infrastructure partners—such as global cloud hosting providers and secure payment processors—under highly strict, non-disclosure and confidentiality agreements. These partnerships exist for the sole purpose of reliably delivering our enterprise-grade services and maintaining our high availability guarantees.`
+        summary: "To reply to your inquiries, deliver client work, and improve our content.",
+        content: `We use the details you submit through our contact or newsletter forms solely to respond to your questions, prepare project estimates, provide requested services, and send occasional engineering updates if you opted in. We never sell, rent, or trade your personal contact information to data brokers or third-party mailing lists.`
     },
     {
-        id: "device-interconnectivity",
-        title: "App & Service Interconnectivity",
+        id: "data-security",
+        title: "4. Security & Data Protection",
+        icon: Shield,
+        summary: "HTTPS encryption, strict access controls, and minimal retention.",
+        content: `All traffic to and from devdesigns.net is encrypted in transit using TLS/HTTPS. Access to client project files, inquiry records, and administrative dashboards is restricted to authorized team members using multi-factor authentication. If you use our interactive chat or automated tools, your private project details are not used to train public AI models.`
+    },
+    {
+        id: "your-rights",
+        title: "5. Your Rights (GDPR & Regional Privacy Laws)",
+        icon: Lock,
+        summary: "Request access, correction, or deletion of your data at any time.",
+        content: `Depending on your location, you have the right to request a copy of the personal data we hold about you, ask us to correct inaccurate details, or request that we delete your contact records. We also respect Do Not Track preferences and cookie consent choices. To exercise any of these rights, email us directly and we will respond within 7 business days.`
+    },
+    {
+        id: "third-party-links",
+        title: "6. External Links & Service Providers",
         icon: Bell,
-        summary: "Local network permissions used only for secure API handshakes.",
-        content: `To provide a cohesive and highly performant enterprise experience, our platform may occasionally request access to coordinate with other necessary edge services or perform local network handshakes. This interconnectivity is maintained strictly for secure API authentication, OpenAI service integration, and real-time infrastructure pulse monitoring. We rigorously respect device boundaries—we do not blindly access your personal system files, interact with other applications' local data, or invoke any non-essential background device services. User consent is critical, and all integration pathways are transparently logged and available for your review.`
+        summary: "Trusted hosting and email partners bound by privacy commitments.",
+        content: `Our blog posts and case studies occasionally link to external tools, documentation, or client websites. Once you leave devdesigns.net, our privacy policy no longer applies, so we encourage you to review the privacy policies of any external sites you visit. We rely on reputable cloud hosting, analytics, and transactional email providers solely to operate this website reliably.`
     }
 ];
 
@@ -59,7 +66,7 @@ export default function PrivacyPage() {
                         animate={{ opacity: 1, x: 0 }}
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-black uppercase tracking-[0.2em]"
                     >
-                        <Lock className="w-4 h-4" /> Data Sovereignty Guaranteed
+                        <Lock className="w-4 h-4" /> Transparency & Privacy
                     </motion.div>
                     <motion.h1
                         initial={{ opacity: 0, y: 20 }}
@@ -75,7 +82,7 @@ export default function PrivacyPage() {
                         transition={{ delay: 0.2 }}
                         className="text-xl text-muted-foreground italic font-medium max-w-2xl"
                     >
-                        Your privacy is the cornerstone of your digital legacy. At DevDesigns, we don&apos;t just protect data; we defend your sovereignty.
+                        Here is a straightforward explanation of what information DevDesigns collects, how cookies and Google AdSense work on our site, and how you can manage your preferences.
                     </motion.p>
                     <motion.div
                         initial={{ opacity: 0 }}
@@ -83,7 +90,7 @@ export default function PrivacyPage() {
                         transition={{ delay: 0.3 }}
                         className="text-sm text-white/40 font-bold"
                     >
-                        Last Updated: February 20, 2026
+                        Last Updated: December 29, 2026
                     </motion.div>
                 </section>
 
@@ -95,7 +102,7 @@ export default function PrivacyPage() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: idx * 0.1 }}
+                            transition={{ delay: idx * 0.08 }}
                             className="glass p-10 md:p-16 rounded-[3.5rem] border border-white/5 bg-white/[0.01] hover:border-primary/20 transition-all duration-500 group relative overflow-hidden"
                         >
                             <div className="absolute top-0 right-0 p-12 opacity-5 group-hover:opacity-10 transition-opacity">
@@ -109,7 +116,7 @@ export default function PrivacyPage() {
                                     </div>
                                     <h2 className="text-3xl font-black italic tracking-tighter leading-tight">{section.title}</h2>
                                     <div className="p-5 rounded-2xl bg-white/5 border border-white/5">
-                                        <p className="text-xs font-bold italic text-primary/80 leading-relaxed uppercase tracking-wider">Quick Summary:</p>
+                                        <p className="text-xs font-bold italic text-primary/80 leading-relaxed uppercase tracking-wider">In Short:</p>
                                         <p className="text-sm font-medium italic mt-2 opacity-70">{section.summary}</p>
                                     </div>
                                 </div>
@@ -129,40 +136,23 @@ export default function PrivacyPage() {
                 <motion.section
                     initial={{ opacity: 0, scale: 0.98 }}
                     whileInView={{ opacity: 1, scale: 1 }}
-                    className="mt-24 p-12 rounded-[3.5rem] glass border border-blue-500/20 bg-blue-500/5 text-center space-y-8"
+                    className="mt-24 p-12 rounded-[3.5rem] glass border border-blue-500/20 bg-blue-500/5 text-center space-y-6"
                 >
                     <div className="w-16 h-16 rounded-full bg-blue-500/10 flex items-center justify-center mx-auto">
                         <Mail className="w-8 h-8 text-blue-400" />
                     </div>
-                    <h2 className="text-4xl font-black italic tracking-tighter">Questions?</h2>
+                    <h2 className="text-4xl font-black italic tracking-tighter">Privacy Questions?</h2>
                     <p className="text-xl text-muted-foreground italic font-medium max-w-xl mx-auto leading-relaxed">
-                        If you have any questions regarding our Privacy Policy or your data sovereignty, our specialized legal team is ready to assist.
+                        If you have questions about how we handle data or want to request deletion of your contact details, reach out to us directly.
                     </p>
                     <div className="text-primary font-black text-2xl italic tracking-tighter">
                         privacy@devdesigns.net
                     </div>
+                    <p className="text-sm text-muted-foreground opacity-70">
+                        DevDesigns · Faridabad, Haryana, India
+                    </p>
                 </motion.section>
             </div>
         </main>
     );
-}
-
-function Mail(props: React.SVGProps<SVGSVGElement>) {
-    return (
-        <svg
-            {...props}
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-        >
-            <rect width="20" height="16" x="2" y="4" rx="2" />
-            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-        </svg>
-    )
 }

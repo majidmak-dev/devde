@@ -96,13 +96,13 @@ export default function Hero() {
                         transition={{ duration: 0.5 }}
                     >
                         <span className="inline-flex items-center px-4 py-1.5 rounded-full border border-primary/20 bg-primary/5 text-sm font-medium text-primary mb-6 glass">
-                            Next-Gen Digital Solutions
+                            Web Engineering & Product Design Studio
                             <ChevronRight className="w-4 h-4 ml-1" />
                         </span>
                         <h1 className="text-4xl sm:text-5xl md:text-8xl font-black tracking-tighter bg-clip-text text-white">
-                            Digital Infrastructure for <br />
+                            Reliable Software for <br />
                             <span className="bg-clip-text text-transparent bg-gradient-to-r from-primary via-emerald-400 to-secondary italic">
-                                Modern Businesses
+                                Growing Businesses
                             </span>
                         </h1>
                     </motion.div>
@@ -113,7 +113,7 @@ export default function Hero() {
                         transition={{ duration: 0.5, delay: 0.1 }}
                         className="text-xl text-muted-foreground max-w-2xl mx-auto italic"
                     >
-                        DevDesigns provides scaleable, production-ready, enterprise-grade digital solutions—from stunning UI/UX to robust hosting and digital marketplace infrastructure.
+                        We design and build fast web applications, custom SaaS products, Power Platform workflows, and reliable cloud hosting for teams that care about craft and speed.
                     </motion.p>
 
                     <motion.div

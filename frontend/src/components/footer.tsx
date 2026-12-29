@@ -53,7 +53,7 @@ export default function Footer() {
                             <span className="text-xl font-bold">DevDesigns</span>
                         </Link>
                         <p className="text-muted-foreground text-sm">
-                            Empowering modern businesses with world-class digital infrastructure and premium experiences.
+                            Independent web engineering, product design, and cloud infrastructure studio based in Faridabad, India.
                         </p>
                         <div className="flex space-x-4">
                             <Link href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="DevDesigns Twitter Profile" className="text-muted-foreground hover:text-primary"><Twitter className="w-5 h-5" aria-hidden="true" /></Link>

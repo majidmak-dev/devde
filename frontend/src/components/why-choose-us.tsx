@@ -40,8 +40,8 @@ export default function WhyChooseUs() {
                             <div className="relative h-full flex items-center justify-center">
                                 <div className="p-8 text-center space-y-4">
                                     <Rocket className="w-20 h-20 text-primary mx-auto mb-4 animate-bounce" />
-                                    <h3 className="text-3xl font-bold italic">&quot;DevDesigns changed our <br /> digital trajectory.&quot;</h3>
-                                    <p className="text-muted-foreground">&mdash; Tech Corp CEO</p>
+                                    <h3 className="text-3xl font-bold italic">&quot;Our checkout speed doubled <br /> in six weeks.&quot;</h3>
+                                    <p className="text-muted-foreground">&mdash; Head of Product, StyleHub Global</p>
                                 </div>
                             </div>
                         </div>

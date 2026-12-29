@@ -20,7 +20,7 @@ import Link from 'next/link';
 const services = [
     {
         title: 'UI/UX Design',
-        description: 'Breathtaking, user-centric interfaces designed to convert and captivate your audience.',
+        description: 'Clear, accessible interfaces and Figma design systems built around how real customers use your product.',
         icon: Layout,
         color: 'from-blue-500 to-indigo-600',
         query: 'app design interface animation',
@@ -28,7 +28,7 @@ const services = [
     },
     {
         title: 'Web & App Dev',
-        description: 'Scalable, high-performance applications built with the latest modern frameworks.',
+        description: 'Fast, maintainable web and mobile apps built with Next.js, React, TypeScript, and clean APIs.',
         icon: Code,
         color: 'from-emerald-500 to-teal-600',
         query: 'coding software development',
@@ -36,31 +36,31 @@ const services = [
     },
     {
         title: 'PowerApps Automation',
-        description: 'Custom Microsoft PowerApps, Power Automate flows, and Dataverse enterprise solutions.',
+        description: 'Custom Microsoft PowerApps, Power Automate workflows, and Dataverse portals that replace manual spreadsheets.',
         icon: Cpu,
         color: 'from-purple-500 to-pink-600',
         query: 'software dashboard workflow',
         href: '/powerapps'
     },
     {
-        title: 'Premium Hosting',
-        description: 'Enterprise-grade hosting solutions with 99.9% uptime and lightning-fast speeds.',
+        title: 'Managed Hosting',
+        description: 'Reliable cloud hosting with 99.9% uptime, automated backups, SSL, and global edge caching.',
         icon: Server,
         color: 'from-orange-500 to-rose-600',
         query: 'datacenter server technology',
-        href: '/contact'
+        href: '/hosting'
     },
     {
         title: 'Domain Booking',
-        description: 'Secure the perfect digital identity with our AI-powered domain suggestions.',
+        description: 'Find, register, and manage your domain names with clean DNS configuration and SSL setup.',
         icon: Globe,
         color: 'from-purple-500 to-pink-600',
         query: 'global network internet digital',
-        href: '/contact'
+        href: '/domain-booking'
     },
     {
         title: 'Digital Shop',
-        description: 'Premium digital assets, templates, and ready-to-deploy software solutions.',
+        description: 'Ready-to-use UI kits, production templates, and tested starter codebases for faster launches.',
         icon: ShoppingBag,
         color: 'from-amber-500 to-orange-600',
         query: 'ecommerce digital technology',
@@ -68,7 +68,7 @@ const services = [
     },
     {
         title: 'SEO & Growth Engine',
-        description: 'Data-driven technical SEO audits and growth strategies to compound high-converting organic traffic.',
+        description: 'Technical SEO audits, Core Web Vitals fixes, and content architecture that steadily grow organic traffic.',
         icon: Search,
         color: 'from-cyan-500 to-blue-600',
         query: 'data analytics business growth',
@@ -76,7 +76,7 @@ const services = [
     },
     {
         title: 'AEO & GEO Optimization',
-        description: 'Dominate ChatGPT, Perplexity, Gemini, and Claude with native LLM manifests, schema graphs, and citations.',
+        description: 'Structured schemas, clean documentation, and fast SSR pages so AI search tools accurately cite your brand.',
         icon: Bot,
         color: 'from-emerald-500 to-teal-600',
         query: 'artificial intelligence neural network technology',
@@ -114,10 +114,10 @@ export default function ServicesGrid() {
                     className="inline-flex items-center space-x-2 text-primary font-bold tracking-widest uppercase text-xs glass px-4 py-2 rounded-full border-primary/20"
                 >
                     <Sparkles className="w-4 h-4" />
-                    <span>Our Expertise</span>
+                    <span>What We Build</span>
                 </motion.div>
-                <h2 className="text-4xl md:text-7xl font-black tracking-tighter italic">End-to-End <span className="text-primary italic">Solutions</span></h2>
-                <p className="text-muted-foreground max-w-2xl mx-auto italic text-lg opacity-80">Comprehensive digital infrastructure tailored for the next generation of businesses.</p>
+                <h2 className="text-4xl md:text-7xl font-black tracking-tighter italic">End-to-End <span className="text-primary italic">Engineering</span></h2>
+                <p className="text-muted-foreground max-w-2xl mx-auto italic text-lg opacity-80">Practical design, full-stack development, and cloud infrastructure tailored to how your team works.</p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 relative z-10">

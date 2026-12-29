@@ -122,7 +122,7 @@ export default function Contact() {
                     animate={{ opacity: 1, y: 0 }}
                 >
                     <h1 className="text-4xl md:text-7xl font-black tracking-tighter">Get in <span className="text-primary italic">Touch</span></h1>
-                    <p className="text-xl text-muted-foreground max-w-2xl mx-auto italic">Let&apos;s discuss how we can build your next-generation digital infrastructure.</p>
+                    <p className="text-xl text-muted-foreground max-w-2xl mx-auto italic">Tell us what you are building. Whether you need a custom web app, a PowerApps workflow, or a technical SEO audit, we usually reply within one business day.</p>
                 </motion.div>
             </section>
 
@@ -162,10 +162,10 @@ export default function Contact() {
                         <div className="relative z-10 space-y-4">
                             <div className="flex items-center space-x-2 text-primary">
                                 <Sparkles className="w-5 h-5" />
-                                <span className="text-xs font-black uppercase tracking-widest">Global Support</span>
+                                <span className="text-xs font-black uppercase tracking-widest">Direct Engineering Support</span>
                             </div>
-                            <h3 className="text-2xl font-black tracking-tight italic">Enterprise-Grade Support</h3>
-                            <p className="text-muted-foreground italic leading-relaxed">Our global team of engineers and designers is ready to assist you no matter where you are based.</p>
+                            <h3 className="text-2xl font-black tracking-tight italic">Talk Directly With Our Team</h3>
+                            <p className="text-muted-foreground italic leading-relaxed">You will hear back directly from a senior engineer or designer in our Faridabad studio—never an automated ticket queue.</p>
                         </div>
                     </div>
                 </div>

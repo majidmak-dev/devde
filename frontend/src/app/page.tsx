@@ -82,8 +82,8 @@ export default function Home() {
           <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -z-10" />
 
           <div className="space-y-4">
-            <h2 className="text-2xl sm:text-4xl md:text-6xl font-black tracking-tighter italic">Ready to Elevate Your <span className="text-primary italic">Digital Presence?</span></h2>
-            <p className="text-muted-foreground max-w-xl mx-auto italic text-lg text-pretty">Join 10,000+ businesses powered by DevDesigns high-performance infrastructure.</p>
+            <h2 className="text-2xl sm:text-4xl md:text-6xl font-black tracking-tighter italic">Want Practical Engineering <span className="text-primary italic">Notes & Updates?</span></h2>
+            <p className="text-muted-foreground max-w-xl mx-auto italic text-lg text-pretty">Subscribe for our weekly architecture guides, Next.js benchmarks, and product notes—written by the engineers who ship them.</p>
           </div>
 
           <form onSubmit={handleSubscribe} className="flex flex-col sm:flex-row justify-center gap-4 pt-4 relative z-10">
@@ -119,7 +119,7 @@ export default function Home() {
             </Button>
           </form>
 
-          <p className="text-xs text-muted-foreground font-bold tracking-widest uppercase opacity-50">Instant Access • No Credit Card Required • AI-Powered Onboarding</p>
+          <p className="text-xs text-muted-foreground font-bold tracking-widest uppercase opacity-50">Practical Engineering Guides • Zero Spam • Unsubscribe Anytime</p>
         </div>
       </section>
     </div>
